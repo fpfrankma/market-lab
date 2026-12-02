@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+# Raw vendor data, caches and derived outputs never enter git: most of it is
+# licensed and the rest is reproducible from public sources.
+data/
+logs/
