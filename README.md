@@ -269,3 +269,7 @@ collection, and no terms of use could be found for Stooq.
    Newey–West 21 lags, frozen costs, three falsifications) on 2009–2014.
 3. Only a candidate that clears all nine promotion gates gets one of the five
    validation attempts.
+
+## License
+
+Code: MIT. See [LICENSE](LICENSE). No vendor data ships with the repository; each source keeps its own terms (see [Data sources and terms](#data-sources-and-terms)).
